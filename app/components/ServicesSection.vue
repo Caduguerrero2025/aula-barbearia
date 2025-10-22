@@ -1,7 +1,7 @@
 <template>
-  <section class="py-20 bg-neutral-900 text-neutral-50">
+  <section class="py-20 bg-gradient-to-br from-neutral-900 via-secondary-900 to-neutral-950 relative overflow-hidden">
     <div class="container mx-auto px-4">
-      <h2 class="text-3xl font-display font-bold mb-6">Nossos Cortes</h2>
+      <h2 class="text-3xl font-display font-bold mb-6 text-neutral-50">Nossos Cortes</h2>
       <p class="text-neutral-300 max-w-2xl mb-8">Escolha entre nossos estilos clássicos e modernos. Clique para ver detalhes ou agendar.</p>
 
       <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6">
